@@ -78,3 +78,4 @@ main article,.arrived,details[open] p{animation:rise .55s ease-out}
 .btn,button,.grid>div,.down,.frame,summary:after{transition:transform .28s ease,box-shadow .3s ease}
 @media(hover:hover){.btn:hover,button:hover,.grid>div:hover{transform:translateY(-4px)}.frame:hover{transform:scale(1.015)}.down:hover{transform:translateY(4px)}}
 }
+.short{display:none}@media(max-width:450px){.short{display:inline}.wide{display:none}#start header nav{gap:4px;font-size:clamp(12px,3.55vw,14px)}#start header b{font-size:clamp(17px,5.3vw,21px)}#start header{flex-wrap:wrap}#start header>a:last-child{padding:8px;font-size:13px}}
