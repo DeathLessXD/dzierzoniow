@@ -1,0 +1,22 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="../style.css"><title>Tool Therm · Dzierżoniów | Projekt</title><body class="tooltherm" style="--pos:50%">
+<header><b>Tool Therm</b><nav><a href="#uslugi">Usługi</a><a href="#o-nas">O Tool Therm</a><a href="#kontakt">Kontakt</a></nav><a href="tel:+48693848699">693 848 699</a></header>
+<main><article><small>Hydraulik w Dzierżoniowie</small><h1>Woda tam,<br><em>gdzie trzeba.</em></h1><p>Od cieknącej baterii po montaż w nowej łazience. Opisz, czego potrzebujesz, i zapytaj o termin w Dzierżoniowie.</p><div class="actions"><a class="btn" href="#kontakt">Opisz zlecenie ↘</a><a href="#uslugi">Usługi ↓</a></div></article><figure role="img" aria-label="Mosiężna bateria nad białą umywalką"></figure></main>
+<aside><span>Pon–pt 8–18</span><a href="https://www.google.com/maps/search/?api=1&query=Tool%20Therm%20Z%C4%85bkowicka%2023%20Dzier%C5%BConi%C3%B3w&query_place_id=ChIJv4ivSqo3DkcR-lqCxQXkaKo" target="_blank" rel="noopener">Ząbkowicka 23, Dzierżoniów ↗</a><a href="tel:+48693848699">Zadzwoń · 693 848 699</a></aside>
+<section id="uslugi"><h2>Usługi hydrauliczne</h2><div class="grid"><div><h3>Naprawy</h3><p>Przecieki, uszkodzone zawory i problemy z armaturą.</p><a href="#kontakt" data-choice="0">Zapytaj o usługę ↘</a></div><div><h3>Instalacje wodne</h3><p>Podłączenia i wymiana elementów instalacji w kuchni i łazience.</p><a href="#kontakt" data-choice="1">Zapytaj o usługę ↘</a></div><div><h3>Ogrzewanie</h3><p>Przegląd instalacji i szukanie przyczyny usterki.</p><a href="#kontakt" data-choice="2">Zapytaj o usługę ↘</a></div></div></section>
+<section class="split" id="o-nas"><h2>O Tool Therm</h2><div><p>Czasami wystarczy wymiana zaworu, innym razem trzeba zajrzeć głębiej. Na początku pytamy, gdzie pojawia się problem, od kiedy trwa i co już udało się sprawdzić. Przy planowanym montażu przyda się model wybranego urządzenia.</p><a href="https://www.google.com/maps/search/?api=1&query=Tool%20Therm%20Z%C4%85bkowicka%2023%20Dzier%C5%BConi%C3%B3w&query_place_id=ChIJv4ivSqo3DkcR-lqCxQXkaKo">Zobacz lokalizację ↗</a></div></section>
+<section class="split" id="kontakt"><div><small>Kontakt</small><h2>Opisz zlecenie</h2><p>W jakiej miejscowości i co wymaga naprawy lub montażu?</p><a href="tel:+48693848699">+48 693 848 699</a></div>
+<form><label>Usługa<select><option>Naprawy</option><option>Instalacje wodne</option><option>Ogrzewanie</option><option>Inne pytanie</option></select></label>
+<label>Imię (opcjonalnie)<input maxlength="40" autocomplete="given-name"></label><label>Wiadomość<textarea required maxlength="380" rows="4" placeholder="W jakiej miejscowości i co wymaga naprawy lub montażu?"></textarea></label>
+<p>Wersja demonstracyjna. Formularz przygotuje tekst na tym urządzeniu. Wysyłkę zatwierdzasz samodzielnie w aplikacji SMS.</p><button>Przygotuj SMS →</button>
+<div hidden><label>Podgląd wiadomości<textarea rows="5" readonly></textarea></label><a class="btn">Otwórz SMS ↗</a> <button type="button">Kopiuj tekst</button><p role="status"></p></div></form></section>
+<footer>Nieoficjalna koncepcja · Zdjęcia AI i przykładowe treści do zatwierdzenia<a href="mailto:rkobus.work@gmail.com">Projekt · Rafał Kobus ↗</a></footer>
+<script>
+const form=document.querySelector('form'),[service,person,message,submit,preview,copy]=form.elements,box=form.querySelector('div'),statusText=form.querySelector('[role=status]');
+document.querySelectorAll('[data-choice]').forEach(link=>link.onclick=()=>{service.selectedIndex=Number(link.dataset.choice);box.hidden=true});
+form.oninput=()=>{box.hidden=true;message.setCustomValidity('')};
+form.onsubmit=e=>{e.preventDefault();if(!message.value.trim()){message.setCustomValidity('Wpisz wiadomość');message.reportValidity();return}
+preview.value='Dzień dobry, '+service.value+' — '+message.value.trim()+' '+person.value.trim();
+box.querySelector('a').href='sms:+48693848699'+(/iPhone|iPad/i.test(navigator.userAgent)?'&':'?')+'body='+encodeURIComponent(preview.value);
+statusText.textContent='';box.hidden=false;preview.focus()};
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(preview.value);statusText.textContent='Skopiowano tekst.'}catch{preview.select();statusText.textContent='Skopiuj zaznaczony tekst ręcznie.'}}
+</script></body></html>
