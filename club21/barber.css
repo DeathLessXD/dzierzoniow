@@ -1,0 +1,69 @@
+#start.club21{--paper:white;--ink:#191919;--wash:#f3f3f2;--a:#191919;--font:Arial,sans-serif;--curve:0;--edge:max(7%,(100% - 1180px)/2);width:100%}
+#start.club21 header,aside,footer{background:#191919;color:white;padding-inline:var(--edge);border-radius:0}
+.brand{display:flex;align-items:center;gap:8px;font-size:25px;font-weight:900;letter-spacing:-.06em}
+#start.club21 nav a[aria-current]{color:white}
+header>a:last-child,.btn,button,form,input,textarea,select,.reverse .frame{border-radius:6px}
+nav{font-size:14px}
+main{display:flex;flex-direction:column;align-items:start;gap:0;position:relative;isolation:isolate;color:white;padding:clamp(74px,10vw,170px) var(--edge) 7%;min-height:min(65vw,1040px)}
+main:before{content:'';position:absolute;inset:0;z-index:-1;background:#171717 url(hero.webp) center 26%/cover;clip-path:polygon(0 0,100% 0,100% 66%,93% 66%,93% 100%,7% 100%,7% 79%,0 79%)}
+main small{color:#eee;font-size:11px}
+h1,h2,h3{font-weight:750}
+h1{font-size:clamp(48px,6.1vw,98px);line-height:.98}
+main p{line-height:1.45;color:#eee;font-size:clamp(16px,1.5vw,22px)}
+.actions{gap:14px}
+.actions a{border:1px solid #fff;background:#161616ba;padding:15px 22px}
+.actions a:hover{background:white;color:#111;text-decoration:none}
+blockquote{margin:auto 0 0 auto;background:#1c1c1c;width:50%;padding:3% 4%;font-size:clamp(16px,1.45vw,22px);line-height:1.45;border-top:solid white clamp(30px,5vw,86px);position:relative}
+blockquote:before{content:'“';display:block;font:bold 78px/.82 Georgia;height:40px;color:#777}
+blockquote:after{content:'';background:white;position:absolute;left:100%;top:0;bottom:0;width:1px}
+section{margin-inline:var(--edge)}
+#styl{text-align:center;padding-block:clamp(46px,6vw,94px)}
+#styl h2{margin:0}
+#styl p{margin:14px auto 36px;color:#595959;max-width:none}
+.looks{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5%;text-align:left}
+.looks a{background:#393939;color:white;padding-bottom:22px;position:relative;overflow:hidden}
+.looks a:nth-child(2){background:#f3f3f3;color:#151515}
+.looks a:last-child{background:#171717}
+.looks h3{margin:20px 20px 7px;font-size:clamp(22px,2vw,31px)}
+.looks h3:after{content:'↘';float:right;font-weight:400}
+.looks span{display:block;margin-inline:20px;font-size:14px}
+.portrait{aspect-ratio:1;background:url(cuts.webp) var(--x) center/301% auto}
+.looks a:hover{text-decoration:none}
+.frame:before,.frame:after{display:none}
+.story{padding-inline:0}
+#kontakt>div>a{font-size:24px;font-weight:bold}
+aside{padding-block:42px}
+footer{border-top:1px solid #444;color:#ddd}
+.rail{background:#ffffffeb;border-radius:20px}
+.up{z-index:6}
+.meter{background:#d6b38b}
+@media(min-width:781px) and (max-width:1060px){
+#start.club21 header{padding-inline:3%;gap:8px}
+#start.club21 nav{gap:12px;font-size:13px}
+.brand{font-size:20px}
+main{padding-top:6%;padding-bottom:4%}
+blockquote{margin-top:5%;border-top-width:20px}
+}
+@media(max-width:780px){
+#start.club21{--edge:5%}
+#start.club21 header nav{gap:12px}
+.brand{font-size:21px}
+main{padding:clamp(280px,74vw,480px) 5% 0;background:linear-gradient(transparent 0,#111 100%) top/100% 100%}
+main:before{background:linear-gradient(transparent 50%,#111 99%) top/100% clamp(370px,95vw,620px) no-repeat,url(hero.webp) 94% top/auto clamp(370px,95vw,620px) no-repeat,#111;clip-path:none}
+main h1{font-size:clamp(48px,11vw,70px)}
+main small{font-size:10px}
+main p{font-size:16px}
+.actions{gap:10px}
+.actions a{padding:14px 13px;font-size:14px}
+blockquote{width:93%;margin:32px -5.55% 0 auto;padding:24px;border:0;border-left:5px solid white;box-shadow:-20vw 18px white}
+blockquote:after{display:none}
+#styl{padding-top:56px}
+.looks{grid-template-columns:1fr;gap:22px;max-width:430px;margin:auto}
+aside,footer{padding-right:60px}
+}
+@media(prefers-reduced-motion:no-preference){
+.portrait{transition:transform .45s}
+.looks a:is(:hover,:focus-visible) .portrait{transform:scale(1.035)}
+}
+@media(min-width:781px){main:before{clip-path:polygon(0 0,100% 0,100% 66%,93% 66%,93% 100%,7% 100%,7% 79%,0 79%)}blockquote{border-top:none;box-shadow:0 clamp(-86px,-5vw,-30px) white;margin-top:auto}main{gap:clamp(54px,7vw,100px)}}
+@media(max-width:450px){#start.club21 header nav{gap:5px;font-size:clamp(11px,3.2vw,14px)}}
